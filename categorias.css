@@ -1,0 +1,763 @@
+:root {
+    --azul-destaque: #00d4ff; 
+    --preto-card: #1a1a1a;
+    --branco-texto: #ffffff;
+    --transicao: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.navegando a {
+  text-decoration: none;
+  padding: 15px;
+  color: white;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+.navegando a:hover {
+    color: var(--azul-destaque);
+    text-shadow: 0 0 10px var(--azul-destaque);
+}
+.filtros{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);    
+}
+.filtros a{
+  text-decoration: none;
+  padding: 15px;
+  color: white;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.navegando{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+#famosos, #filmes-terror, .slasher, .filmes-psicopatas {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+[class*="card-"]:hover, .baixo-orcamento:hover {
+    transform: translateY(-10px); 
+}
+[class*="card-"]:hover img, .baixo-orcamento:hover img{
+    filter: grayscale(0%);
+    box-shadow: 0 0 20px var(--azul-destaque);
+    transform: scale(1.03);
+}
+#famosos img{
+    width: 150px;
+    height: 250px;
+}
+#Terror{
+    display: flex;
+    padding: 70px;
+    flex-direction: column;
+    align-items: center;
+}
+#famosos{
+    display: flex;
+    gap: 15px;
+}
+#card-baixo-orcamento{
+   display: flex;
+   flex-direction: column;
+}
+#filmes-terror{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+    flex-wrap: wrap;
+}
+#filmes-terror img{
+    width: 150px;
+    height: 250px;
+}
+section img{
+    border-radius: 8px;
+}
+#card-baixo-orcamento h1{
+    text-align: center;
+}
+section h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+#filmes-slasher{
+     border-radius: 8px;
+    display: flex;
+     padding: 70px;
+    flex-direction: column;
+}
+.slasher{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.slasher img{
+    width: 150px;
+    height: 250px;
+}
+#filmes-slasher h1{
+  text-align: center;
+}
+#filmes-psicopata{
+    display: flex;
+    flex-direction: column;
+}
+.filmes-psicopatas{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.filmes-psicopatas img{
+    width: 150px;
+    height: 250px;
+}
+#filmes-psicopata h1{
+  text-align: center;    
+}
+#dc-recomenda{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+#dc-recomenda img{
+    width: 150px;
+    height: 250px;
+}
+.principais-dc{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#dc-recomenda h1{
+    text-align: center;
+}
+.batman-dc{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center
+}
+#filmes-batman{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.batman-dc img{
+width: 150px;
+height: 250px; 
+}
+#filmes-batman h1{
+ text-align: center;   
+}
+#serie-dc img{
+width: 150px;
+height: 250px;     
+}
+#serie-dc{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.cards-dc{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#serie-dc h1{
+    text-align: center;
+}
+.dc-desenhos{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.dc-desenhos img{
+width: 150px;
+height: 250px;   
+}
+#desenho-dc h1{
+    text-align: center;
+}
+#desenho-dc{
+display: flex;
+flex-direction: column;
+padding: 40px;
+}
+.cards-famosos img{
+    width: 150px;
+    height: 250px;
+}
+.cards-famosos{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#famosos-marvel{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+#titulo-marvel h1{
+    text-align: center;
+}
+.homem-aranha img{
+    width: 150px;
+    height: 250px;
+}
+.homem-aranha{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#aranha-marvel h1{
+    text-align: center;
+}
+#aranha-verso{
+    display: flex;
+    flex-direction: column;
+}
+.vingadores-galaxia img{
+    width: 150px;
+    height: 250px;
+}
+.vingadores-galaxia{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#vingadores-titulo h1{
+    text-align: center;
+}
+#vingadores-marvel{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.capitao-ferro{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.capitao-ferro img{
+    width: 150px;
+    height: 250px;
+}
+#capitao-titulo h1{
+    text-align: center;
+}
+#capitao-america{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.dorama-romance{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.dorama-romance img{
+    width: 150px;
+    height: 250px;
+}
+#coreia-romance h1{
+    text-align: center;
+}
+#coreia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.filmes-romance-divertido img{
+    width: 150px;
+    height: 250px;
+}
+.filmes-romance-divertido{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#filmes-comedia-divertida h1{
+    text-align: center;
+}
+#filmes-comedia-romantica{
+    display: flex;
+    flex-direction: column;
+}
+.filmes-epicos{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.filmes-epicos img{
+    width: 150px;
+    height: 250px;
+}
+#romance-epico{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+#epico-titulo h1{
+    text-align: center;
+}
+.makoto-shikay{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.makoto-shikay img{
+    width: 150px;
+     height: 250px;
+}
+#animes-titulo h1{
+    text-align: center;
+}
+#anime-romance{
+    display: flex;
+    flex-direction: column;
+}
+.genero-aventura{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.genero-aventura img{
+     width: 150px;
+     height: 250px;
+}
+#aventura-titulo h1{
+    text-align: center;
+}
+#aventura-filmes{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+.harry-potter{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.harry-potter img{
+     width: 150px;
+     height: 250px;
+}
+#titulo-potter h1{
+    text-align: center;
+}
+#aventura-potter{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.mundo-vorazes{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.mundo-vorazes img{
+     width: 150px;
+     height: 250px;
+}
+#jogos-vorazes h1{
+    text-align: center;
+}
+#senhor-titulos h1{
+    text-align: center;
+}
+#senhor-aneis{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+.hobbit-aneis{
+display: flex;
+gap: 15px;
+justify-content: center;
+justify-items: center;
+}
+.hobbit-aneis img{
+     width: 150px;
+     height: 250px;
+}
+.catalogo-desenho{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-desenho img{
+     width: 150px;
+     height: 250px;
+}
+#titulo-desenho{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+#titulo-desenho h1{
+    text-align: center;
+}
+.catalogo-sony{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-sony img{
+    width: 150px;
+    height: 250px;
+}
+#titulo-sony h1{
+  text-align: center;
+}
+#desenho-sony{
+    display: flex;
+    flex-direction: column;
+}
+.catalogo-disney{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-disney img{
+  width: 150px;
+  height: 250px;
+}
+#titulo-disney h1{
+  text-align: center;
+}
+#desenho-disney{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.catalogo-dreamWorks{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-dreamWorks img{
+  width: 150px;
+  height: 250px;
+}
+#titulo-dreamWorks h1{
+    text-align: center;
+}
+#desenho-dreamWorks{
+    display: flex;
+    flex-direction: column;
+}
+.catalogo-series-famosas{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-series-famosas img{
+  width: 150px;
+  height: 250px; 
+}
+#titulo-series h1{
+    text-align: center;
+}
+#series-famosas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.catalogo-series-adolescente{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.catalogo-series-adolescente img{
+  width: 150px;
+  height: 250px;  
+}
+#titulo-series-adolescente h1{
+    text-align: center;
+}
+#series-adolescente{
+    display: flex;
+    flex-direction: column;
+}
+.catalogo-series-terror{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.catalogo-series-terror img{
+  width: 150px;
+  height: 250px;   
+}
+#titulo-series-terror h1{
+    text-align: center;
+}
+#series-terror{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.catalogo-series-criminal{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.catalogo-series-criminal img{
+  width: 150px;
+  height: 250px;  
+}
+#titulo-series-criminal h1{
+    text-align: center;
+}
+#titulo-series-criminal{
+    display: flex;
+    flex-direction: column;
+}
+.catalogo-filmes-brasileiro{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-filmes-brasileiro img{
+  width: 150px;
+  height: 250px; 
+}
+#titulo-brasileiro h1{
+    text-align: center;
+}
+#filmes-brasileiros-famosos{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.catalogo-filmes-brasileiro-comedia{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-filmes-brasileiro-comedia img{
+  width: 150px;
+  height: 250px;  
+}
+#titulo-brasileiro-comedia h1{
+    text-align: center;
+}
+#filmes-brasileiros-comedia{
+    display: flex;
+    flex-direction: column;
+}
+.catalogo-filmes-brasileiro-romance{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.catalogo-filmes-brasileiro-romance img{
+  width: 150px;
+  height: 250px;   
+}
+#filmes-brasileiros-romance{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+#titulo-brasileiro-romance h1{
+   text-align: center;
+}
+.catalogo-filmes-brasileiro-infantil img{
+  width: 150px;
+  height: 250px  
+}
+.catalogo-filmes-brasileiro-infantil{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#titulo-brasileiro-infantil h1{
+ text-align: center;
+}
+#filmes-brasileiros-infanti{
+    display: flex;
+    flex-direction: column;
+}
+dialog{
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+button{
+    border-radius: 15px;
+    background-color: orangered;
+    position: relative;
+    top: -400px;
+    left: 550px;
+    width: 25px;
+    height: 25px;
+    border: none;
+}
+@media(max-width: 820px){
+#famosos, #filmes-terror, .slasher, .filmes-psicopatas {
+    display: grid;
+    gap: 25px;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    
+}
+section h1{
+    font-size: 18px;
+
+}
+.navegando a {
+  text-decoration: none;
+  padding: 15px;
+  font-size: 10px;
+  color: white;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+.navegando{
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+.filtros{
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);    
+}
+.filtros a{
+  text-decoration: none;
+  padding: 10px;
+  color: white;
+  font-size: 10px;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.principais-dc, .batman-dc, .cards-dc, .dc-desenhos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.dorama-romance, .filmes-romance-divertido, .filmes-epicos, .makoto-shikay{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.cards-famosos, .homem-aranha, .vingadores-galaxia, .capitao-ferro{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.catalogo-desenho, .catalogo-sony, .catalogo-disney, .catalogo-dreamWorks{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.genero-aventura, .harry-potter, .mundo-vorazes, .hobbit-aneis{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.catalogo-series-famosas, .catalogo-series-adolescente, .catalogo-series-terror, .catalogo-series-criminal{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+
+}
+.catalogo-filmes-brasileiro, .catalogo-filmes-brasileiro-comedia, .catalogo-filmes-brasileiro-romance, .catalogo-filmes-brasileiro-infantil{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+  }
+  
+dialog {
+    position: fixed; 
+    padding: 20px;
+    border-radius: 15px;
+    border: none;
+    overflow: visible; 
+}
+dialog button {
+    border-radius: 50%; 
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    position: absolute; 
+    top: 10px;    
+    right: 10px;  
+    left: auto; 
+    width: 30px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    z-index: 1001; 
+}
+dialog iframe{
+    width: 250px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+}
+dialog h1{
+    font-size: 15px;
+    text-align: center;
+}
+}

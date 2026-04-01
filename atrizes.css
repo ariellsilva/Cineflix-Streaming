@@ -1,0 +1,677 @@
+#foto-anne{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#foto-anne img{
+width: 150px;
+height: 150px;
+border-radius: 50%;
+}
+#foto-jolie{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#foto-jolie img{
+width: 150px;
+height: 150px;
+border-radius: 50%;  
+}
+#foto-julia img{
+width: 150px;
+height: 150px;
+border-radius: 50%;  
+}
+#foto-julia{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#foto-octavia{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#foto-octavia img{
+width: 150px;
+height: 150px;
+border-radius: 50%;  
+}
+#foto-sandra img{
+width: 150px;
+height: 150px;
+border-radius: 50%;  
+}
+#foto-sandra{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#foto-whoopi img{
+width: 150px;
+height: 150px;
+border-radius: 50%; 
+}
+#foto-whoopi{
+display: flex;
+gap: 30px;
+justify-content: center;
+justify-items: center;
+padding: 40px 80px;
+}
+#colecoes-sandra{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+section img{
+    border-radius: 8px;
+}
+.titulo-sandra-romance h1{
+    text-align: center;
+}
+.espaco-sandra-romance{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-sandra-romance img{
+    width: 150px;
+    height: 250px;    
+}
+section h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+}
+header p {
+    color: white;
+    font-style: italic;
+}
+.filtros a{
+ text-decoration: none;
+ padding: 10px;
+ color: white;
+ font-size: 12px;
+ text-transform: uppercase;
+ font-weight: 500;
+ transition: 0.3s;
+}
+.filtros{
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+}
+#colecoes-sandra-acao{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-sandra-acao h1{
+    text-align: center;
+}
+.espaco-sandra-acao{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-sandra-acao img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-sandra-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-sandra-dramas h1{
+    text-align: center;
+}
+.espaco-sandra-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-sandra-dramas img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-depp-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-sandra-familia h1{
+    text-align: center;
+}
+.espaco-sandra-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-sandra-familia img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-jolie{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-jolie-suspense h1{
+    text-align: center;
+}
+.espaco-jolie-suspense{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px; 
+}
+.espaco-jolie-suspense img{
+    width: 150px;
+    height: 250px;     
+}
+#colecoes-jolie-acao{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-jolie-acao h1{
+    text-align: center;
+}
+.espaco-jolie-acao{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;  
+}
+.espaco-jolie-acao img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-jolie-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;      
+}
+.titulo-jolie-dramas h1{
+    text-align: center;
+}
+.espaco-jolie-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;  
+}
+.espaco-jolie-dramas img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-jolie-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;      
+}
+.titulo-jolie-familia h1{
+    text-align: center;
+}
+.espaco-jolie-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;   
+}
+.espaco-jolie-familia img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-anne{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;   
+}
+.titulo-anne-romance h1{
+    text-align: center;
+}
+.espaco-anne-romance{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;   
+}
+.espaco-anne-romance img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-anne-comedia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-anne-comedia h1{
+    text-align: center;
+}
+.espaco-anne-comedia img{
+    width: 150px;
+    height: 250px;  
+}
+.espaco-anne-comedia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;  
+}
+#colecoes-anne-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-anne-dramas h1{
+    text-align: center;
+}
+.espaco-anne-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;  
+}
+.espaco-anne-dramas img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-anne-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-anne-familia h1{
+    text-align: center;
+}
+.espaco-anne-familia img{
+    width: 150px;
+    height: 250px;
+}
+.espaco-anne-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;  
+}
+#colecoes-whoopi{
+    display: flex;
+    flex-direction: column;
+    padding: 40px
+}
+.titulo-whoopi-familia h1{
+    text-align: center;
+}
+.espaco-whoopi-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-whoopi-familia img{
+    width: 150px;
+    height: 250px;
+}
+#colecoes-whoopi-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;   
+}
+.titulo-whoopi-dramas h1{
+    text-align: center;
+}
+.espaco-whoopi-dramas img{
+    width: 150px;
+    height: 250px;
+}
+.espaco-whoopi-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px; 
+}
+#colecoes-whoopi-comedia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-whoopi-comedia h1{
+    text-align: center;
+}
+.espaco-whoopi-comedia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px; 
+}
+.espaco-whoopi-comedia img{
+    width: 150px;
+    height: 250px;
+}
+#colecoes-whoopi-policial{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-whoopi-policial h1{
+    text-align: center;
+}
+.espaco-whoopi-policial{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px; 
+}
+.espaco-whoopi-policial img{
+    width: 150px;
+    height: 250px;
+}
+#colecoes-Spencer{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-Spencer-familia h1{
+    text-align: center;
+}
+.espaco-Spencer-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px; 
+}
+.espaco-Spencer-familia img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-Spencer-comedia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-Spencer-comedia h1{
+    text-align: center;
+}
+.espaco-Spencer-comedia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-Spencer-comedia img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-Spencer-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-Spencer-dramas h1{
+    text-align: center;
+}
+.espaco-Spencer-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-Spencer-dramas img{
+    width: 150px;
+    height: 250px;    
+}
+#colecoes-Spencer{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;    
+}
+.titulo-Spencer-suspense h1{
+    text-align: center;
+}
+.espaco-Spencer-suspense{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-Spencer-suspense img{
+    width: 150px;
+    height: 250px;      
+}
+#colecoes-julia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;   
+}
+.titulo-julia-familia h1{
+    text-align: center;
+}
+.espaco-julia-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-julia-familia img{
+    width: 150px;
+    height: 250px;      
+}
+#colecoes-julia-comedia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;      
+}
+.titulo-julia-comedia h1{
+    text-align: center;
+}
+.espaco-julia-comedia img{
+    width: 150px;
+    height: 250px;  
+}
+.espaco-julia-comedia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+#colecoes-Spencer-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;      
+}
+.titulo-julia-dramas h1{
+    text-align: center;
+}
+.espaco-julia-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-julia-dramas img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-julia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;    
+}
+.titulo-julia-suspense h1{
+  text-align: center;
+}
+.espaco-julia-suspense{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-julia-suspense img{
+    width: 150px;
+    height: 250px; 
+}
+dialog{
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+dialog h1{
+    text-align: center;
+}
+dialog button{
+    border-radius: 15px;
+    background-color: orangered;
+    position: relative;
+    top: -395px;
+    left: 550px;
+    width: 25px;
+    height: 25px;
+    border: none;
+}
+header{
+background-color: #28293a;
+color: white;
+}
+@media(max-width: 820px){
+.filtros a{
+  text-decoration: none;
+  padding: 10px;
+  color: white;
+  font-size: 9px;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+.filtros{
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);   
+}
+dialog {
+    position: fixed; 
+    padding: 20px;
+    border-radius: 15px;
+    border: none;
+    overflow: visible; 
+}
+dialog button {
+    border-radius: 50%; 
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    position: absolute; 
+    top: 10px;    
+    right: 10px;  
+    left: auto; 
+    width: 30px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    z-index: 1001; 
+}
+dialog iframe{
+    width: 250px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+}
+dialog h1{
+    font-size: 15px;
+    text-align: center;
+}
+#foto-jolie{
+display: flex;
+flex-direction: column;
+}
+#foto-jolie img{
+    width: 120px;
+    height: 120px;
+}
+.espaco-jolie-suspense, .espaco-jolie-acao, .espaco-jolie-dramas, .espaco-jolie-familia{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#foto-anne{
+display: flex;
+flex-direction: column;
+}
+#foto-anne img{
+    width: 120px;
+    height: 120px; 
+}
+.espaco-anne-romance, .espaco-anne-comedia, .espaco-anne-dramas, .espaco-anne-familia{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#foto-julia img{
+    width: 120px;
+    height: 120px;
+}
+#foto-julia{
+display: flex;
+flex-direction: column;
+}
+.espaco-julia-familia, .espaco-julia-comedia, .espaco-julia-dramas, .espaco-julia-suspense{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#foto-sandra{
+display: flex;
+flex-direction: column;
+}
+#foto-sandra img{
+    width: 120px;
+    height: 120px;
+}
+.espaco-sandra-romance, .espaco-sandra-acao, .espaco-sandra-dramas, .espaco-sandra-familia{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#foto-octavia{
+display: flex;
+flex-direction: column;
+}
+#foto-octavia img{
+    width: 120px;
+    height: 120px; 
+}
+.espaco-Spencer-familia, .espaco-Spencer-comedia, .espaco-Spencer-dramas, .espaco-Spencer-suspense{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#foto-whoopi{
+display: flex;
+flex-direction: column;
+}
+#foto-whoopi img{
+    width: 120px;
+    height: 120px; 
+}
+.espaco-whoopi-familia, .espaco-whoopi-dramas, .espaco-whoopi-comedia, .espaco-whoopi-policial{
+    display: grid;
+     grid-template-columns: 1fr 1fr;
+ }
+}

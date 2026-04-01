@@ -1,0 +1,698 @@
+#comedia-escrachada{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+#foto-adam img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+#foto-adam{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    justify-items: center;
+    padding: 40px 80px;
+}
+.texto-adam p{
+text-justify:justify;
+}
+#foto-ryan{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    justify-items: center;
+     padding: 40px 80px;
+}
+#foto-ryan img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+#foto-will img{
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+}
+#foto-will{
+ display: flex;
+ gap: 30px;
+ justify-content: center;
+ justify-items: center;
+ padding: 40px 80px;
+}
+#foto-travolta img{
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+}
+#foto-travolta{
+ display: flex;
+ gap: 30px;
+ justify-content: center;
+ justify-items: center;
+ padding: 40px 80px;
+}
+#foto-jackie img{
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+}
+#foto-jackie{
+ display: flex;
+ gap: 30px;
+ justify-content: center;
+ justify-items: center;
+ padding: 40px 80px;
+}
+#foto-depp{
+ display: flex;
+ gap: 30px;
+ justify-content: center;
+ justify-items: center;
+ padding: 40px 80px;
+}
+#foto-depp img{
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+}
+section h4{
+    font-size: 14px;
+}
+.espaco-escrachada{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.espaco-escrachada img{
+    width: 150px;
+    height: 250px;
+}
+.titulo-escrachada h1{
+    text-align: center;
+}
+#comedia-romance{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.espaco-romance{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-romance img{
+    width: 150px;
+    height: 250px;
+}
+.titulo-romance h1{
+    text-align: center;
+}
+#comedia-drama{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.espaco-drama{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-drama img{
+    width: 150px;
+    height: 250px;   
+}
+.titulo-drama h1{
+    text-align: center;
+}
+#comedia-animacao{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-animacao h1{
+    text-align: center;
+}
+.espaco-animacao{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-animacao img{
+    width: 150px;
+    height: 250px;     
+}
+#ryan-herois{
+ display: flex;
+ flex-direction: column;
+ padding: 40px;
+}
+.espaco-ryan{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+section img{
+    border-radius: 8px;
+}
+.espaco-ryan img{
+    width: 150px;
+    height: 250px;  
+}
+.titulo-ryan h1{
+    text-align: center;
+}
+#comedia-ryan-romance{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.espaco-ryan-romance{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-ryan-romance img{
+    width: 150px;
+    height: 250px; 
+}
+.titulo-ryan-romance h1{
+    text-align: center;
+}
+#comedia-ryan-drama{
+display: flex;
+flex-direction: column;
+padding: 40px;
+}
+.titulo-ryan-drama h1{
+    text-align: center;
+}
+.espaco-ryan-drama{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-ryan-drama img{
+    width: 150px;
+    height: 250px; 
+}
+#comedia-ryan-animacao{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-ryan-animacao h1{
+    text-align: center;
+}
+.espaco-ryan-animacao{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-ryan-animacao img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-smith{
+display: flex;
+flex-direction: column;
+padding: 40px;
+}
+.titulo-smith h1{
+    text-align: center;
+}
+.espaco-smith{
+display: flex;
+justify-content: center;
+justify-items: center;
+gap: 15px;
+}
+.espaco-smith img{
+    width: 150px;
+    height: 250px;  
+}
+#colecoes-smith-policial{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-smith-policial h1{
+    text-align: center;
+}
+.espaco-policial-smith img{
+    width: 150px;
+    height: 250px;   
+}
+.espaco-policial-smith{
+display: flex;
+justify-content: center;
+justify-items: center;
+gap: 15px;  
+}
+#colecoes-smith-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.espaco-smith-dramas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-smith-dramas img{
+    width: 150px;
+    height: 250px;   
+}
+.titulo-smith-dramas h1{
+    text-align: center;
+}
+#colecoes-smith-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-smith-familia h1{
+    text-align: center;
+}
+.espaco-smith-familia{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+.espaco-smith-familia img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-travolta{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-travolta h1{
+    text-align: center;
+}
+.espaco-travolta{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.espaco-travolta img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-travolta-policial{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-travolta-policial h1{
+   text-align: center;
+}
+.espaco-policial-travolta{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+.espaco-policial-travolta img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-travolta-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-travolta-dramas h1{
+    text-align: center;
+}
+.espaco-travolta-dramas img{
+    width: 150px;
+    height: 250px; 
+}
+.espaco-travolta-dramas{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;
+}
+#colecoes-travolta-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.titulo-smith-familia h1{
+    text-align: center;
+}
+.espaco-travolta-familia img{
+    width: 150px;
+    height: 250px; 
+}
+.espaco-travolta-familia{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center; 
+}
+#colecoes-chan{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.espaco-chan{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center; 
+}
+.espaco-chan img{
+    width: 150px;
+    height: 250px; 
+}
+.titulo-chan h1{
+   text-align: center; 
+}
+#colecoes-chan-policial{
+    display: flex;
+    flex-direction: column;
+    padding: 40px; 
+}
+.titulo-chan-policial h1{
+   text-align: center;   
+}
+.espaco-policial-chan{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center; 
+}
+.espaco-policial-chan img{
+    width: 150px;
+    height: 250px;   
+}
+#colecoes-chan-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;     
+}
+.titulo-chan-dramas h1{
+   text-align: center;     
+}
+.espaco-chan-dramas{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center; 
+}
+.espaco-chan-dramas img{
+    width: 150px;
+    height: 250px;     
+}
+.titulo-chan-familia h1{
+   text-align: center;       
+}
+.espaco-chan-familia{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center; 
+}
+.espaco-chan-familia img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-chan-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;   
+}
+#colecoes-depp{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;     
+}
+.titulo-depp h1{
+   text-align: center;      
+}
+.espaco-depp img{
+    width: 150px;
+    height: 250px; 
+}
+.espaco-depp{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;    
+}
+#colecoes-depp-suspense{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-depp-suspense h1{
+   text-align: center;   
+}
+.espaco-suspense-depp{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;  
+}
+.espaco-suspense-depp img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-depp-dramas{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;  
+}
+.titulo-depp-dramas h1{
+   text-align: center;     
+}
+.espaco-depp-dramas{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;  
+}
+.espaco-depp-dramas img{
+    width: 150px;
+    height: 250px; 
+}
+#colecoes-depp-familia{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;   
+}
+.titulo-depp-familia h1{
+   text-align: center;    
+}
+.espaco-depp-familia{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    justify-items: center;    
+}
+.espaco-depp-familia img{
+    width: 150px;
+    height: 250px;   
+}
+dialog{
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+dialog button{
+    border-radius: 15px;
+    background-color: orangered;
+    position: relative;
+    top: -394px;
+    left: 550px;
+    width: 25px;
+    height: 25px;
+    border: none;
+}
+dialog h1{
+    text-align: center;
+}
+.filtros a{
+  text-decoration: none;
+  padding: 10px;
+  color: white;
+  font-size: 15px;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+.filtros{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);   
+}
+header{
+background-color: #28293a;
+color: white;
+}
+header p {
+    color: white;
+    font-style: italic;
+}
+section h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+}
+@media(max-width: 820px){
+.filtros a{
+  text-decoration: none;
+  padding: 10px;
+  color: white;
+  font-size: 9px;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+.filtros{
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    background: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(10px); 
+    padding: 20px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+    border-bottom: 2px solid #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);   
+}
+.espaco-ryan,.espaco-ryan-romance, .espaco-ryan-drama, .espaco-ryan-animacao{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+dialog {
+    position: fixed; 
+    padding: 20px;
+    border-radius: 15px;
+    border: none;
+    overflow: visible; 
+}
+dialog button {
+    border-radius: 50%; 
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    position: absolute; 
+    top: 10px;    
+    right: 10px;  
+    left: auto; 
+    width: 30px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    z-index: 1001; 
+}
+dialog iframe{
+    width: 250px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+}
+dialog h1{
+    font-size: 15px;
+    text-align: center;
+}
+#foto-ryan{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#foto-ryan img{
+        width: 122px;
+        height: 120px;
+}
+    #foto-will{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #foto-will img{
+        width: 122px;
+        height: 120px;
+    }
+    .espaco-smith, .espaco-policial-smith, .espaco-smith-dramas, .espaco-smith-familia{
+        display: grid;
+        grid-template-columns: 1fr 1fr;     
+    } 
+    #foto-travolta{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #foto-travolta img{
+        width: 122px;
+        height: 120px;
+ 
+    }
+    .espaco-travolta, .espaco-policial-travolta, .espaco-travolta-dramas, .espaco-travolta-familia{
+        display: grid;
+        grid-template-columns: 1fr 1fr;     
+    } 
+    #foto-adam{
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+    #foto-adam img{
+        width: 122px;
+        height: 120px;
+    }       
+    .espaco-escrachada, .espaco-romance, .espaco-drama, .espaco-animacao{
+        display: grid;
+        grid-template-columns: 1fr 1fr;     
+    } 
+    #foto-jackie{
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+    #foto-jackie img{
+        width: 122px;
+        height: 120px;
+    }
+    .espaco-chan, .espaco-policial-chan, .espaco-chan-dramas, .espaco-chan-familia{
+        display: grid;
+        grid-template-columns: 1fr 1fr;     
+    }
+    #foto-depp img{
+        width: 122px;
+        height: 120px;
+    }
+    #foto-depp{
+        display: flex;
+        flex-direction: column;
+        align-items: center;   
+    }
+    .espaco-depp, .espaco-suspense-depp, .espaco-depp-dramas, .espaco-depp-familia{
+        display: grid;
+        grid-template-columns: 1fr 1fr;     
+    }
+
+
+}

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cine.css">
+    <title>Cineflix</title>
+</head>
+<body>
+    <div class="nome">
+        <div class="titulo">
+        <h1>Cineflix</h1>
+        </div>
+
+        <nav class="filtros-menu">
+            <a href="#Menu">Menu</a>
+            <a href="series.html">Series</a>
+            <a href="filmesBr.html">Filmes</a>
+        </nav>
+    </div>
+
+    <header id="Menu">
+
+       <div class="slider">
+       <div class="slides">
+
+        <input type="radio" name="radio-btn" id="radio1">
+        <input type="radio" name="radio-btn" id="radio2">
+        <input type="radio" name="radio-btn" id="radio3">
+
+        <div class="slide first">
+            <img src="img/banner 3.jpg" alt="imagem1">
+            <button class="btn-trailer-1"><a href="https://youtu.be/cDNkh5WybZo?si=2GQeiR4AOGmRmfH6" target="_blank">Assistir Trailer</a></button>
+        </div>
+        <div class="slide">
+            <img src="img/banner 2.jpeg" alt="imagem2">
+            <button class="btn-trailer-2"><a href="https://youtu.be/14qzQDMcTqM?si=Jqf6UJyZ4pt4puXZ" target="_blank">Assistir Trailer</a></button>
+        </div>
+        <div class="slide">
+            <img src="img/banner 1.webp" alt="imagem3">
+            <button class="btn-trailer-3"><a href="https://youtu.be/KeNEGtsCWEk?si=zYpcBdVyhzhJyJ3g" target="_blank">Assistir Trailer</a></button>
+        </div>
+
+        <div class="navigation-auto">
+            <div class="auto-btn1"></div>
+            <div class="auto-btn2"></div>
+            <div class="auto-btn3"></div>
+        </div>
+
+       </div>
+
+       <div class="manual-navigation">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+       </div>
+
+       </div>
+        
+    </header>
+
+    <div class="filtros">
+        <a href="horror.html">Horror</a>
+        <a href="dc.html">Dc</a>
+        <a href="romance.html">Romance</a>
+        <a href="desenhos.html">Desenhos</a>
+        <a href="marvel.html">Marvel</a>
+        <a href="aventura.html">Aventura</a>
+    </div>
+
+    <main>
+
+    <section id="filmes">
+
+        <div class="sem-genero">
+        <h1>Filmes para toda familia</h1>
+
+        <div class="demais">
+        <img src="img/12 é demais.jpg" alt="">
+        <h4>12 é demais</h4>
+        </div>
+        <dialog id="modal1">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/F79BR4YGBUM?si=MeQrQp20K5_pZ18i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+             <h1>12 é demais</h1>
+             <button class="fechar">X</button>
+        </dialog>
+
+
+        <div class="vampiro">
+        <img src="img/Minha Vampira.webp" alt="">
+        <h4>Minha Babá é uma <br> Vampira</h4>
+        </div>
+        <dialog id="modal2">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ZrCG5R_szhY?si=2W7S8GTpoiZdtpcX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Minha Babá é uma Vampira</h1>
+        <button class="sair">X</button>
+        </dialog>
+
+        <div class="gente-grande">
+        <img src="img/gente-grande.jpg" alt="">
+        <h4>Gente Grande</h4>
+        </div>
+        <dialog id="modal3">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/oi5zj5hxtl0?si=B4p5xjKhxga1TnND" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Gente Grande</h1>
+        <button class="fechando">X</button>
+        </dialog>
+
+        <div class="mascara">
+        <img src="img/mascara.jpg" alt="">
+        <h4>O Máskara</h4>
+        </div>
+        <dialog id="modal4">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/LZl69yk5lEY?si=K2yJIqKRmOf0LPTh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>O Máskara</h1>
+        <button class="minimizar">X</button>
+        </dialog>
+
+        <div class="titanic">
+        <img src="img/titanic.webp" alt="">
+        <h4>Titanic</h4>
+        </div>
+        <dialog id="modal5">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/w2p9UR9LE1Y?si=pYMU6R0nOlYNgKay" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+         <h1>Titanic</h1>
+        <button class="dropar">X</button>
+        </dialog>
+
+        <div class="guerraMundos">
+        <img src="img/guerra-dos-mundos.webp" alt="">
+        <h4>Guerra dos Mundos</h4>
+        </div>
+        <dialog id="modal6">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/V4Gd73_Tzbo?si=zghYv2YH0RHJklFt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Guerra dos Mundos</h1>
+        <button class="reduzir">X</button>
+        </dialog>
+        </div>
+
+
+    <div id="terror">
+
+        <div id="horror-generos">
+            <h1>filmes de Terror</h1>
+            <div class="sobrenatural card-filme">
+            <img src="img/sobrenatural.jpg" alt="">
+            <h4>Sobrenatural</h4>
+        </div>
+       <dialog id="modal7">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/yHfaQy2vAG0?si=RyBPCju4ndizmFyf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Sobrenatural</h1>
+        <button class="fechar1">X</button>
+        </dialog>
+
+        <div class="anabelle card-filme">
+        <img src="img/anabelle.png" alt="">
+        <h4>Anabelle</h4>
+        </div>
+        <dialog id="modal8">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/LZdOeLs5HCI?si=Y0SnZw9z7CmiOwBJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Anabelle</h1>
+        <button class="fechar2">X</button>
+        </dialog>
+
+        <div class="chorona card-filme">
+         <img src="img/chorona.jpg" alt="">
+         <h4>A Maldição da Chorona</h4> 
+        </div>
+        <dialog id="modal9">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/-_LbnJqW6us?si=otiuuYEz_E3X-jgt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>A Maldição da Chorona</h1>
+        <button class="fechar3">X</button>
+        </dialog>
+
+        <div class="panico card-filme">
+         <img src="img/panico.jpg" alt="">
+         <h4>Pânico</h4>   
+        </div>
+        <dialog id="modal10">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/lv6ZJx0OtF8?si=pjeQghSlEP8syf9V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Pânico</h1>
+        <button class="fechar4">X</button>
+        </dialog>
+
+        <div class="grito card-filme">
+        <img src="img/grito.jpg" alt="">
+        <h4>O Grito</h4>
+        </div>
+        <dialog id="modal11">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Kp_-KZH_vlQ?si=TATTBTDQ4-xyG_uR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>O Grito</h1>
+        <button class="fechar5">X</button>
+        </dialog>
+
+        <div class="sexta-feira card-filme">
+        <img src="img/sexta feira.webp" alt="">
+        <h4>Sexta-Feira 13</h4>
+        </div>
+        <dialog id="modal12">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/GlaD7Tc1JUM?si=gv0ibKrSje75FtY-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Sexta-Feira 13</h1>
+        <button class="fechar6">X</button>
+        </dialog>
+
+        </div>
+        </div>
+
+        <div id="comedia-romantica">
+          <h1>Filmes de comédia</h1>
+        
+          <div class="de-repente card-romance">
+            <img src="img/de repente.webp" alt="">
+            <h4>De repente 30</h4>
+        </div>
+        <dialog id="modal13">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/NV7PBRBcxu0?si=TO5jQXr696HqSwAf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>De repente 30</h1>
+        <button class="fechar7">X</button>
+        </dialog>
+
+        <div class="a-proposta card-romance">
+            <img src="img/a proposta.jpg" alt="">
+            <h4>A Proposta</h4>
+        </div>
+        <dialog id="modal14">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/xltqFbYf7AI?si=0D-Yn82sOSHBg08k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>A Proposta</h1>
+        <button class="fechar8">X</button>
+        </dialog>
+
+        <div class="casamento-grego card-romance">
+            <img src="img/casamento.jpg" alt="">
+            <h4>Casamento Grego</h4>
+        </div>
+        <dialog id="modal15">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/HDFuenNuQcg?si=quYG2QfxNqH8Q5VA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Casamento Grego</h1>
+        <button class="fechar9">X</button>
+       </dialog>
+
+        <div class="melhor-amigo card-romance">
+        <img src="img/melhor amigo.jpg" alt="">
+            <h4>O Melhor Amigo da <br> Noiva</h4>
+        </div>
+        <dialog id="modal16">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/sTpoU3gXi3g?si=FlgF_uxG0tpRD0gF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>O Melhor Amigo da Noiva</h1>
+        <button class="fechar10">X</button>
+        </dialog>
+
+        <div class="verdade-nua card-romance">
+        <img src="img/verdade nua e crua].webp" alt="">
+            <h4>A Verdade Nua e Crua</h4>
+        </div>
+        <dialog id="modal17">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/VVn1EjYAjdY?si=XNWHUIF2nqufQISr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>A Verdade Nua e Crua</h1>
+        <button class="fechar11">X</button>
+        </dialog>
+
+        <div class="primeira-vez card-romance">
+            <img src="img/primeira vez addam.webp" alt="">
+            <h4>Como Se Fosse a <br> Primeira Vez</h4>
+        </div>
+        <dialog id="modal18">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/YuwH_MHGYdA?si=9_Lf2ZkuRfBlFUoL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h1>Como Se Fosse a Primeira Vez</h1>
+        <button class="fechar12">X</button>
+        </dialog>
+
+        </div>
+    </section>
+
+
+
+     <section id="atores">
+        <h1>Atores conhecidos</h1>
+
+   <div id="atores-card">
+    <div class="adam">
+        <a href="adam.html"><img src="img/adam.webp" alt=""></a>
+        <h4>Adam Sandler</h4>
+    </div>
+
+    <div class="reynolds">
+        <a href="reynolds.html"><img src="img/reynolds.jpg" alt=""></a>
+        <h4>Ryan Reynolds</h4>
+    </div>
+
+    <div class="smith">
+        <a href="will.html"><img src="img/will.webp" alt=""></a>
+        <h4>Will Smith</h4>
+    </div>
+
+    <div class="travolta">
+        <a href="travolta.html"><img src="img/john.jpg" alt=""></a>
+        <h4>John Travolta</h4>
+    </div>
+
+    <div class="jackie-chan">
+        <a href="jackie.html"><img src="img/jackie-chan.webp" alt=""></a>
+        <h4>Jackie Chan</h4>
+    </div>
+
+    <div class="johnny-depp">
+        <a href="johnny.html"><img src="img/JohnnyDepp.webp" alt=""></a>
+        <h4>Jhonny Depp</h4>
+    </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="atrizes">
+    <h1>Atrizes conhecidas</h1>
+
+<div id="atrizes-card">
+
+    <div class="sandra-bulok">
+        <a href="sandra.html"><img src="img/sandra bullock.jpg" alt=""></a>
+        <h4>Sandra Bullock</h4>
+    </div>
+
+    <div class="angelina-jolie">
+        <a href="angelina.html"><img src="img/Angelina-Jolie.webp" alt=""></a>
+        <h4>Angelina Jolie</h4>
+    </div>
+
+    <div class="anne-hathaway">
+        <a href="anne.html"><img src="img/Anne_Hathaway.jpg" alt=""></a>
+        <h4>Anne Hathaway</h4>
+    </div>
+    
+    <div class="whoopi-goldberg">
+        <a href="whoopi.html"><img src="img/Whoopi Goldberg.jpg" alt=""></a>
+        <h4>Whoopi Goldberg</h4>
+    </div>
+
+    <div class="octavia-spencer">
+        <a href="octavia.html"><img src="img/Octavia Spencer.jpg" alt=""></a>
+        <h4>Octavia Spencer</h4>
+    </div>
+
+    <div class="julia-roberts">
+        <a href="julia.html"><img src="img/julia-roberts.webp" alt=""></a>
+        <h4>Julia Roberts</h4>
+    </div>
+
+</div>
+</section>
+
+
+
+ <section id="premiacao">
+    <h1>Filmes Brasileiros: Sucessos que foram indicados ao Oscar!</h1>
+
+    <div id="info-card">
+        <div class="ainda-estou">
+            <a href="oscarbr.html"><img src="img/fernanda-torres-interpreta-eunice-paiva-no-filme-ainda-estou-aqui.avif" alt=""></a>
+            <h4>Ainda Estou Aqui (2024/2025)</h4>
+            <p>Diferente dos anteriores que já são clássicos consolidados, este é o sucesso mais recente que reacendeu a paixão brasileira pelo Oscar. Dirigido por Walter Salles (o mesmo de Central do Brasil), o filme marca o retorno triunfal da parceria entre o diretor e a família Montenegro (desta vez com Fernanda Torres e uma participação especial de Fernanda Montenegro).</p>
+        </div>
+
+        <div class="pagador-promessas">
+            <a href="oscarbr.html"><img src="img/pagador de promessas.jpg" alt=""></a>
+            <h4>O Pagador de Promessas (1963)</h4>
+            <p>Foi o primeiro filme brasileiro e o primeiro da América do Sul a ser indicado ao Oscar de Melhor Filme Estrangeiro. Dirigido por Anselmo Duarte e baseado na peça de Dias Gomes, o filme já havia feito história ao ganhar a Palma de Ouro em Cannes(o único brasileiro até hoje a conquistar o prêmio máximo do festival francês).</p>
+        </div>
+
+        <div class="central-brasil">
+            <a href="oscarbr.html"><img src="img/2020-1249-central-do-brasil-background.avif" alt=""></a>
+            <h4>Central do Brasil (1999)</h4>
+            <p>Este é, talvez, o filme que mais gerou comoção nacional e uma sensação de "quase lá" na história do nosso cinema. Concorreu em duas categorias: Melhor Filme Estrangeiro e Melhor Atriz para Fernanda Montenegro, brasileira e latino-americana indicada ao Oscar de Melhor Atriz por uma atuação em língua portuguesa.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<script src="jscript.js"></script>
+
+</body>
+</html>

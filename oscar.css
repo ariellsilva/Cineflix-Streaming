@@ -1,0 +1,183 @@
+:root {
+    --preto-fundo: #0a0a0a;
+    --preto-card: #161616;
+    --cor-azul: #00d4ff; 
+    --azul-escuro: #28293a; 
+    --branco-texto: #e0e0e0;
+    --cinza-subtitulo: #aaaaaa;
+    --transicao: all 0.3s ease;
+}
+nav a{
+   text-decoration: none; 
+   padding: 10px;
+}
+nav{
+    text-align: center;
+}
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+body {
+    background-color: var(--preto-fundo);
+    color: var(--branco-texto);
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.8; 
+    overflow-x: hidden;
+}
+#AindaEstouAqui h2, h3{
+    text-align: center;
+}
+#AindaEstouAqui p{
+   text-justify: justify;
+}
+#PagadorDePromessas h2, h3{
+    text-align: center;
+}
+section img {
+    width: 100%;
+    max-width: 1000px; 
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 30px auto;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    filter: brightness(0.9);
+    transition: var(--transicao);
+}
+#tema h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.2;
+}
+#tema {
+    padding: 120px 0 60px 0;
+    text-align: center;
+    border-bottom: 1px solid #222;
+    margin-bottom: 40px;
+}
+#CentralDoBrasil h2, h3{
+    text-align: center;
+}
+#CentralDoBrasil, #PagadorDePromessas, #AindaEstouAqui{
+    padding: 80px 20px;
+}
+#CentralDoBrasil, #PagadorDePromessas, #AindaEstouAqui{
+    background-color: var(--azul-escuro);
+}
+.nome {
+    background-color: rgba(10, 10, 10, 0.9);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+.filtros-menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+section {
+    margin-bottom: 80px;
+    padding: 40px;
+    background-color: var(--preto-card);
+    border-radius: 16px;
+    border: 1px solid #222;
+    transition: var(--transicao);
+}
+section h2 {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: left;
+}
+section h3 {
+    color: white;
+    font-size: 1.4rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-left: 3px solid var(--dourado-oscar);
+    padding-left: 15px;
+}
+.filtros-menu a {
+    text-decoration: none;
+    color: var(--cinza-subtitulo);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: var(--transicao);
+    font-weight: 600;
+}
+section ul {
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    padding-left: 20px;
+}
+section ul li {
+    color: var(--cinza-subtitulo);
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+section p {
+    color: var(--branco-texto);
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+    text-align: justify;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+section ul p {
+    font-style: italic;
+    color: #888;
+    font-size: 0.95rem;
+    margin-top: -10px;
+    margin-bottom: 20px;
+    background-color: rgba(255,255,255,0.03);
+    padding: 10px 15px;
+    border-radius: 8px;
+    border-left: 2px solid #333;
+}
+@media(max-width: 820px){
+#CentralDoBrasil img, #PagadorDePromessas img, #AindaEstouAqui img{
+    width: 250px;
+    height: auto;
+
+} 
+#CentralDoBrasil h2, #PagadorDePromessas h2, #AindaEstouAqui h2{
+    font-size: 18px;
+
+}   
+#tema h1{
+font-size: 20px;
+}
+.nome {
+    background-color: rgba(10, 10, 10, 0.9);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+.nome a{
+font-size: 12px;
+}
+#CentralDoBrasil h3, #PagadorDePromessas h3, #AindaEstouAqui h3{
+ font-size: 15px;
+}
+   }
