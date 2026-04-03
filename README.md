@@ -38,12 +38,10 @@ As principais adaptações mobile incluem:
 
 ---
 
-🗄️ Persistência de Dados (Backend as a Service)
+## 🗄️ Persistência de Dados (Backend as a Service)
 O projeto utiliza o Firebase para o gerenciamento de informações sensíveis e armazenamento de dados dos usuários, garantindo segurança e escalabilidade:
 
 Firebase Authentication: Responsável pelo fluxo de cadastro e login, utilizando o método de autenticação por E-mail e Senha.
-
-Cloud Firestore: Banco de dados NoSQL utilizado para armazenar perfis de usuários, preferências e metadados de cadastro de forma estruturada.
 
 Segurança: Implementação de regras de segurança para garantir que os dados dos usuários sejam protegidos e acessíveis apenas por proprietários autorizados.
 
